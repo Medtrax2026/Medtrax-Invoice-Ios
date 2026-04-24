@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "Illustration=Dot Confetti, Component=Successful Illustrations.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "Illustration=Dot Confetti, Component=Successful Illustrations@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "Illustration=Dot Confetti, Component=Successful Illustrations@3x.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
